@@ -1,0 +1,21 @@
+{
+  "name": "actividadpoo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start:e1": "node dist/ejercicio1.js",
+    "start:e2": "node dist/ejercicio2.js",
+    "start:e3": "node dist/ejercicio3.js",
+    "start:e4": "node dist/ejercicio4.js",
+    "start:e5": "node dist/ejercicio5.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "typescript":"^5.9.2"
+}
+}

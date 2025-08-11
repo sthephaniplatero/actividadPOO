@@ -1,0 +1,15 @@
+# Dependencias de Node
+node_modules/
+
+# Código compilado
+dist/
+
+# Archivos de logs
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración del editor
+.vscode/
